@@ -1,1 +1,122 @@
-These are the points of interest pages.
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bethany Lazarus | Data Analyst</title>
+<meta name="description" content="Data analyst portfolio: BI pipelines, dashboards, and student retention modeling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf9;--card:#fff;--text:#1c1917;--muted:#57534e;--line:#e7e5e4;--accent:#7a1f3d;--chip:#f5f0f2}
+@media (prefers-color-scheme:dark){:root{--bg:#141212;--card:#1d1a1a;--text:#f5f5f4;--muted:#a8a29e;--line:#2e2a2a;--accent:#e07a9a;--chip:#2a2124}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 16px 64px}
+a{color:var(--accent);text-decoration:none;font-weight:500}
+a:hover{text-decoration:underline}
+header{display:flex;gap:24px;align-items:center;margin-bottom:40px}
+header img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid var(--line);flex-shrink:0}
+h1{font-size:2rem;line-height:1.2;margin:0}
+.role{color:var(--muted);margin:4px 0 10px}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.95rem}
+h2{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:44px 0 14px;font-weight:600}
+h3{font-size:1.1rem;margin:0 0 2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:14px}
+.meta{color:var(--muted);font-size:.9rem;margin-bottom:10px}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin:4px 0}
+dl{margin:10px 0 0;display:grid;grid-template-columns:96px 1fr;gap:6px 14px}
+dt{font-weight:600}
+dd{margin:0}
+.note{font-size:.9rem;color:var(--muted);margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid .card{margin:0}
+.grid p{margin:6px 0 10px;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--chip);border-radius:999px;padding:3px 12px;font-size:.9rem}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+@media (max-width:560px){header{flex-direction:column;align-items:flex-start}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="assets/headshot.png" alt="Bethany Lazarus">
+  <div>
+    <h1>Bethany Lazarus</h1>
+    <p class="role">Data Analyst · Knoxville, TN</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/bethany-lazarus-bb1663194/">LinkedIn</a>
+      <a href="mailto:bethlaz100@gmail.com">Email</a>
+      <a href="https://github.com/blazarus1">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<p>I build data pipelines and dashboards that turn messy, multi-source data into clear KPIs. I also teach data courses at Texas Woman's University, and my master's research focused on predicting student retention.</p>
+
+<h2>Featured project</h2>
+<div class="card">
+  <h3>Predicting Retention for Master's STEM Students</h3>
+  <div class="meta">Master's capstone · Texas Woman's University · 2025</div>
+  <dl>
+    <dt>Question</dt><dd>Which master's STEM students are at risk of leaving, and in which semester?</dd>
+    <dt>Data</dt><dd>Six entering cohorts from TWU's Institutional Research office: demographics, program format, assistantship status and term GPAs.</dd>
+    <dt>Approach</dt><dd>Cleaned and encoded the data in Python, tracked retention semester by semester, and compared logistic regression, decision trees and neural networks using cross-validation, precision and recall.</dd>
+    <dt>Why</dt><dd>An early-warning model lets advisors reach at-risk students before they leave.</dd>
+  </dl>
+  <p class="note">The student data is confidential, so no data, code or results are shown here.</p>
+</div>
+
+<h2>Experience</h2>
+<div class="card">
+  <h3>BI Data &amp; Reporting Analyst II</h3>
+  <div class="meta">Mid-States Distributing · July 2025 – Present</div>
+  <ul>
+    <li>Manage 40+ Domo ETL pipelines combining 1B+ rows of point-of-sale data from 12 sources.</li>
+    <li>Built 5 reporting apps end to end, used by 50+ staff and 200+ member stakeholders.</li>
+    <li>Cut data errors from several per week to near zero with an automated validation app.</li>
+    <li>Saved $2,000 monthly by retiring an outdated AI process.</li>
+  </ul>
+</div>
+<div class="card">
+  <h3>Adjunct Professor &amp; Graduate Teaching Assistant</h3>
+  <div class="meta">Texas Woman's University · May 2024 – Present</div>
+  <ul>
+    <li>Teach programming, Big Data and interface design to about 15 students per semester.</li>
+  </ul>
+</div>
+
+<h2>Other projects</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Exercise &amp; Health Classification</h3>
+    <p>k-Nearest Neighbors in Python to predict experience level and BMI from workout data.</p>
+    <a href="https://github.com/blazarus1/TWU-school-projects/blob/main/data-mining-fall2024/CSCI5833_CourseProject.ipynb">Notebook →</a>
+  </div>
+  <div class="card">
+    <h3>Advertising Sales Regression</h3>
+    <p>Linear regression predicting sales from TV, radio and newspaper spend.</p>
+    <a href="https://github.com/blazarus1/TWU-school-projects/blob/main/machine-learning-fall2024/LinearRegression_BL.ipynb">Notebook →</a>
+  </div>
+  <div class="card">
+    <h3>SQL Business Queries</h3>
+    <p>Revenue, customer and staffing questions answered in SQL against a sales database.</p>
+    <a href="https://github.com/blazarus1/TWU-school-projects/tree/main/data-warehousing-spring2024">SQL files →</a>
+  </div>
+</div>
+
+<h2>Skills</h2>
+<div class="chips">
+  <span>SQL</span><span>Excel</span><span>Tableau</span><span>Domo</span><span>Power BI</span><span>Python</span><span>R</span><span>SAS</span><span>SPSS</span><span>Microsoft Fabric</span>
+</div>
+
+<h2>Education</h2>
+<p style="margin:0">M.S. Data Science &amp; Informatics, Texas Woman's University, 2025 · GPA 4.0<br>
+B.S. Informatics, Texas Woman's University, 2023 · Student-athlete, TWU Gymnastics</p>
+
+<footer>All course projects: <a href="https://github.com/blazarus1/TWU-school-projects">github.com/blazarus1/TWU-school-projects</a></footer>
+</main>
+</body>
+</html>
