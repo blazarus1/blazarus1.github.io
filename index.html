@@ -30,7 +30,11 @@ dl{margin:10px 0 0;display:grid;grid-template-columns:96px 1fr;gap:6px 14px}
 dt{font-weight:600}
 dd{margin:0}
 .note{font-size:.9rem;color:var(--muted);margin-top:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.grid .wide{grid-column:1/-1}
+.shot{display:block;margin:-6px -8px 14px}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}
+.shot:hover img{border-color:var(--accent)}
 .grid .card{margin:0}
 .grid p{margin:6px 0 10px;font-size:.95rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -56,7 +60,28 @@ footer{margin-top:48px;color:var(--muted);font-size:.85rem}
 
 <p>I build data pipelines and dashboards that turn messy, multi-source data into clear KPIs. I also teach data courses at Texas Woman's University, and my master's research focused on predicting student retention.</p>
 
-<h2>Featured project</h2>
+<h2>Projects</h2>
+<div class="grid">
+  <div class="card">
+    <a class="shot" href="https://github.com/blazarus1/TWU-school-projects/blob/main/data-mining-fall2024/CSCI5833_CourseProject.ipynb"><img src="assets/knn-accuracy.png" alt="Line chart of KNN training and test accuracy across 20 to 39 neighbors"></a>
+    <h3>Exercise &amp; Health Classification</h3>
+    <p>k-Nearest Neighbors in Python to predict experience level and BMI from workout data.</p>
+    <a href="https://github.com/blazarus1/TWU-school-projects/blob/main/data-mining-fall2024/CSCI5833_CourseProject.ipynb">View notebook →</a>
+  </div>
+  <div class="card">
+    <a class="shot" href="https://github.com/blazarus1/TWU-school-projects/blob/main/machine-learning-fall2024/LinearRegression_BL.ipynb"><img src="assets/ad-regression.png" alt="Scatter plots with regression lines of sales against TV, radio and newspaper spend"></a>
+    <h3>Advertising Sales Regression</h3>
+    <p>Linear regression predicting sales from TV, radio and newspaper spend.</p>
+    <a href="https://github.com/blazarus1/TWU-school-projects/blob/main/machine-learning-fall2024/LinearRegression_BL.ipynb">View notebook →</a>
+  </div>
+  <div class="card wide">
+    <h3>SQL Business Queries</h3>
+    <p>Revenue, customer and staffing questions answered in SQL against a sales database.</p>
+    <a href="https://github.com/blazarus1/TWU-school-projects/tree/main/data-warehousing-spring2024">View SQL files →</a>
+  </div>
+</div>
+
+<h2>Master's research</h2>
 <div class="card">
   <h3>Predicting Retention for Master's STEM Students</h3>
   <div class="meta">Master's capstone · Texas Woman's University · 2025</div>
@@ -76,25 +101,6 @@ footer{margin-top:48px;color:var(--muted);font-size:.85rem}
   <ul>
     <li>Teach programming, Big Data and interface design to about 15 students per semester.</li>
   </ul>
-</div>
-
-<h2>Other projects</h2>
-<div class="grid">
-  <div class="card">
-    <h3>Exercise &amp; Health Classification</h3>
-    <p>k-Nearest Neighbors in Python to predict experience level and BMI from workout data.</p>
-    <a href="https://github.com/blazarus1/TWU-school-projects/blob/main/data-mining-fall2024/CSCI5833_CourseProject.ipynb">Notebook →</a>
-  </div>
-  <div class="card">
-    <h3>Advertising Sales Regression</h3>
-    <p>Linear regression predicting sales from TV, radio and newspaper spend.</p>
-    <a href="https://github.com/blazarus1/TWU-school-projects/blob/main/machine-learning-fall2024/LinearRegression_BL.ipynb">Notebook →</a>
-  </div>
-  <div class="card">
-    <h3>SQL Business Queries</h3>
-    <p>Revenue, customer and staffing questions answered in SQL against a sales database.</p>
-    <a href="https://github.com/blazarus1/TWU-school-projects/tree/main/data-warehousing-spring2024">SQL files →</a>
-  </div>
 </div>
 
 <h2>Skills</h2>
